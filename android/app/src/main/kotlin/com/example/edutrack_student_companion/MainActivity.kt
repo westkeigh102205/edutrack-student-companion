@@ -1,0 +1,5 @@
+package com.example.edutrack_student_companion
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
